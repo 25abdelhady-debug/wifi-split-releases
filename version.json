@@ -1,8 +1,8 @@
 {
-    "version":  2,
-    "android":  "https://github.com/25abdelhady-debug/wifi-split-releases/releases/download/v2/wifi_split.apk",
-    "android_sha256":  "db8ce3e604bbbfe1ac5b4032f7acd69387266827349bc9d52d6693f61b87dd68",
-    "windows":  "https://github.com/25abdelhady-debug/wifi-split-releases/releases/download/v2/wifi_split_windows.zip",
-    "windows_sha256":  "1badeefd9a23b3d9db962c0db5954a7edb4ca09e17a02f17ff9e154d08167e4c",
-    "notes":  "device status and GB MB format"
+    "version":  3,
+    "android":  "https://github.com/25abdelhady-debug/wifi-split-releases/releases/download/v3/wifi_split.apk",
+    "android_sha256":  "db567e6edfe7cab2842be0813f0f1e8aed940a909b9f04eefd477cc0570eff09",
+    "windows":  "https://github.com/25abdelhady-debug/wifi-split-releases/releases/download/v3/wifi_split_windows.zip",
+    "windows_sha256":  "430ba0ee51990b1f434d5802f6ccc1520941bfd1b9a92d5fd37c20350eda48ee",
+    "notes":  "update badge, share, help icons"
 }
