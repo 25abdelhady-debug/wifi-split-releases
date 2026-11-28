@@ -1,8 +1,8 @@
 {
-    "version":  5,
-    "android":  "https://github.com/25abdelhady-debug/wifi-split-releases/releases/download/v5/wifi_split.apk",
-    "android_sha256":  "d6ad1418bb76a52229b3d4b7ce73722f512d41c39d688d01a92daf793635fa7b",
-    "windows":  "https://github.com/25abdelhady-debug/wifi-split-releases/releases/download/v5/wifi_split_windows.zip",
-    "windows_sha256":  "02dabdebc2145b49c70a18f74a041380015a7a3fa6568b718b8b467886392c2c",
-    "notes":  "اختبار التحديث التلقائي"
+    "version":  6,
+    "android":  "https://github.com/25abdelhady-debug/wifi-split-releases/releases/download/v6/wifi_split_v6.apk",
+    "android_sha256":  "7ec87f209ba79c18eff3dd13b5b87d2f744f6a449232cf5eb9533d14c2799b47",
+    "windows":  "https://github.com/25abdelhady-debug/wifi-split-releases/releases/download/v6/wifi_split_windows_v6.zip",
+    "windows_sha256":  "e527bca15293c0c4476729cf6e314646ee54d48cceb7491319ec5d045cd34583",
+    "notes":  "Update progress and error messages"
 }
