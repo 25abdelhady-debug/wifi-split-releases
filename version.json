@@ -1,12 +1,12 @@
 {
-    "version":  11,
-    "android":  "https://github.com/25abdelhady-debug/wifi-split-releases/releases/download/v11/wifi_split_v11.apk",
-    "android_sha256":  "6e14cfecd1ef60e7d40ed04b256cccf5b388bbca0b906baa67ad398c04285485",
-    "windows":  "https://github.com/25abdelhady-debug/wifi-split-releases/releases/download/v11/wifi_split_windows_v11.zip",
-    "windows_sha256":  "6480522cd4dc6b310b540475ed4d5e8b0bccf9707a9a703214d8956610607c25",
-    "notes":  "v11",
-    "android_arm64":  "https://github.com/25abdelhady-debug/wifi-split-releases/releases/download/v11/wifi_split_v11_arm64.apk",
-    "android_arm64_sha256":  "576a6e48b5bb00bd794ea54f823b0a289538ad9c14a617d825ee72c216fdbc5f",
-    "android_armv7":  "https://github.com/25abdelhady-debug/wifi-split-releases/releases/download/v11/wifi_split_v11_armv7.apk",
-    "android_armv7_sha256":  "c104946090fe5885f856b944d75ee416c33dba702c15b7d09e7dab9c59a20790"
+    "version":  12,
+    "android":  "https://github.com/25abdelhady-debug/wifi-split-releases/releases/download/v12/wifi_split_v12.apk",
+    "android_sha256":  "56e4f6264fda015f6da55ff31539da40f070eefe43decd8cc78a5ccf5eb4375d",
+    "windows":  "https://github.com/25abdelhady-debug/wifi-split-releases/releases/download/v12/wifi_split_windows_v12.zip",
+    "windows_sha256":  "e168df62d2611d359d06ab7c6d11f95a37e634b4f7d825e6ade0d8aa23e884b6",
+    "notes":  "",
+    "android_arm64":  "https://github.com/25abdelhady-debug/wifi-split-releases/releases/download/v12/wifi_split_v12_arm64.apk",
+    "android_arm64_sha256":  "72e20fb769917e6c2d6465bb73fa9b3643a5b8df29fde4f9a3650b2b90ec6149",
+    "android_armv7":  "https://github.com/25abdelhady-debug/wifi-split-releases/releases/download/v12/wifi_split_v12_armv7.apk",
+    "android_armv7_sha256":  "c71fc44c4da872b24720a5281a8ae09005874553a7f223909c55bbd77d983152"
 }
